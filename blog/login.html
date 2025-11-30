@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница Блога</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Мой Блог</h1>
+        <nav>
+            <a href="login.html">Вход</a>
+            <a href="register.html">Регистрация</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <h2>Последние записи</h2>
+        
+        <article>
+            <h3>Привет, мир!</h3>
+            <p>Это первая запись в моем блоге. Здесь будет интересный контент.</p>
+            <small>Опубликовано 10 ноября 2025</small>
+        </article>
+        
+        <hr>
+        
+        <article>
+            <h3>Основы веб-разработки</h3>
+            <p>Краткое введение в HTML, CSS и JavaScript.</p>
+            <small>Опубликовано 5 ноября 2025</small>
+        </article>
+
+        <hr>
+        
+        <p>Для создания новых записей и комментирования, пожалуйста, <a href="login.html">войдите</a> или <a href="register.html">зарегистрируйтесь</a>.</p>
+    </div>
+</body>
+</html>
